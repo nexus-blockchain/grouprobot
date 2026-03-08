@@ -1,0 +1,41 @@
+# GroupRobot — Rust + TEE 离链执行程序
+# 忽略构建产物、本地配置、密钥、IDE 与系统文件
+
+# Rust / Cargo
+/target
+
+# 本地环境配置（含 BOT_TOKEN、密钥等敏感信息）
+.env
+.env.local
+.env.*.local
+
+# 运行时数据目录（DATA_DIR）
+/data
+
+# 密钥与证书
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# Gramine SGX 构建产物
+gramine/*.sig
+gramine/*.manifest
+gramine/*.token
+
+# Debug / Log
+*.log
+*.rs.bk
+
+# IDE / Editor
+.idea/
+.vscode/
+.cursor/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
